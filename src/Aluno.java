@@ -7,6 +7,14 @@ public class Aluno {
     private double lealdade;
     private String casa;
 
+    public Aluno(String nome, int idade, double coragem, double inteligencia, double ambicao, double lealdade){
+        this.nome = nome;
+        this.idade = idade;
+        this.coragem = coragem;
+        this.inteligencia = inteligencia;
+        this.ambicao = ambicao;
+        this.lealdade = lealdade;
+    }
 
     public String getNome() {
         return nome;
@@ -71,7 +79,7 @@ public class Aluno {
     }
 
     public String calcularCasa(){
-        String maior;
+        String maior = "grifinoria";
         double grifinoria;
         double sonserina;
         double corvinal;
